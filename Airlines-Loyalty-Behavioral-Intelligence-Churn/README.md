@@ -43,7 +43,7 @@ To run the dashboard locally:
 * `data_pipeline.py`: Handles data cleaning (negative salaries, targeted demographic imputation) and feature engineering using a strict chronological split to prevent data leakage.
 * `train_model.py`: Trains the Random Forest predictive churn model.
 * `segmentation.py`: Executes the K-Means clustering algorithm.
-* `generate_notebook.py`: Generates the `analysis_results.ipynb` Jupyter Notebook for interactive data science exploration.
+* `analysis_results.ipynb`: Jupyter Notebook for interactive data science exploration.
 * `app.py`: The main Streamlit dashboard application.
 
 ## 📝 Business Recommendations
