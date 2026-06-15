@@ -1,0 +1,19 @@
+# Datasets
+datasets/
+*.csv
+
+# Machine Learning Models
+*.pkl
+
+# Python Caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# MacOS
+.DS_Store
